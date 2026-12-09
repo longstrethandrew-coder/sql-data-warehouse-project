@@ -9,7 +9,7 @@
 
   Warning:
     Running this script wil drop the entire 'DataWarehouse' database if it exists. 
-    All data in the database will be permanently deleted. Proceed with caustion and ensure you have proper backups before running this script.
+    All data in the database will be permanently deleted. Proceed with caution and ensure you have proper backups before running this script.
 
   */
   
