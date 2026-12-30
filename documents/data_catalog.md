@@ -9,7 +9,7 @@ It consists of dimension tables and fact tables for specific business metrics
 
 1. gold.dim_customers\
    **Purpose**: Stores customer dtails enriched with demographic and geopgraphic data.\
-   **Columns**:\
+   **Columns**:
    
 |Column Name| Data Type| Description|
 |:--- |:--- |:---|
