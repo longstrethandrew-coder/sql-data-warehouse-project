@@ -7,8 +7,16 @@ It consists of dimension tables and fact tables for specific business metrics
 
 ========================================================================================================================================
 
-1. gold.dim_customers
-   Purpose: Stores customer dtails enriched with demographic and geopgraphic data
-   Columns:
+1. gold.dim_customers\
+   **Purpose**: Stores customer dtails enriched with demographic and geopgraphic data.\
+   **Columns**:\
+   
+|Column Name| Data Type| Description|
+|:--- |:--- |:---|
+| customer_key | INT |Sorrogate key uniquely identifying each customer record in the dimension table.|
+|customer_id| INT | Unique numerical identifier assigned to each customer.|
+|customer_number| NVARCHAR(50) | Alphanumeric identifier representing the customer, used for tracking and referencing.|
+|first_name | NVARCHAR(50) | The customer's first name, as recorded in the system.|
+|last_name | NVARCHAR(50) | The customer's last name or family name.|
+|country | NVARCHAR(50) | The country of residence for the customer (e.g., 'United States').|
 
-     
